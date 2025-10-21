@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual envs
+env/
+venv/
+.venv/
+.Python
+
+# IDEs / editors
+.vscode/
+.idea/
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and reports
+*.log
+coverage/
+htmlcov/
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+
+# Test artifacts
+.pytest_cache/
+.mypy_cache/
+
+# Database files (local dev)
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Environment / secrets
+.env
+instance/
+secrets.json
+
+# Node (if any)
+node_modules/
+
+# static uploads (if you keep them locally)
+uploads/
+media/
+.env
